@@ -1,6 +1,6 @@
 <div align="center">
 
-![Integrated Market Study: Report Design & Layout](assets/banner.png)
+![Integrated Market Study: Report Design & Layout](banner.png)
 
 # 📐 Integrated Market Study: Report Design & Layout
 
@@ -52,7 +52,7 @@
 
 A report of roughly 40 pages only works if the reader can find things. The layout makes this structure visible at a glance:
 
-![Report structure](assets/report_anatomy.png)
+![Report structure](report_anatomy.png)
 
 ---
 
@@ -60,7 +60,7 @@ A report of roughly 40 pages only works if the reader can find things. The layou
 
 The report uses one accent colour, one typeface (Arial) and a strict rule: **colour is used only where it carries meaning.** Green, amber and orange appear almost nowhere except the evidence-strength table, so a reader learns what they mean on the first page and can trust them on every page after.
 
-![Design system](assets/design_system.png)
+![Design system](design_system.png)
 
 ### Design principles applied
 
